@@ -16,7 +16,7 @@ I’m a passionate software engineer with experience in **full-stack development
 
 ## 🚀 Experience  
 
-### 💻 Software Engineer – *AvianBPO* (Jan 2023 – Present)  
+### 💻 Software Engineer – *AvianBPO* (Jan 2025 – Aug 2026)  
 - Developed **VPN Master Pro (Desktop VPN App)** using *NextJS, Typescript, NodeJS, ElectronJS, MySQL, IndexDB*.  
 - Built & deployed **ip.vpnmasterpro.com** (IP checking tool).  
 - Built & deployed **news.vpnmasterpro.com** (Social webapp).  
